@@ -1,7 +1,6 @@
 # Documentação Funcional
 
 O sistema deverá permitir o cadastro  de receitas e suas demais informações como nome, valor, data, status.
-
 O sistema deverá permitir o cadastro de despesas e suas demais informações como nome, valor, status, data, forma de pagamento.
 
 O sistema deve permitir o cadastro de categorias de receitas e despesas para auxiliar o usuário na separação de suas transações.
